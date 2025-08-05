@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  text-align: center;
+  background-color: blanchedalmond;
+  margin: 30px;
+}
+.main-container {
+  display: flex;
+  justify-content: center;
+}
+.btn {
+  width: 200px;
+  height: 200px;
+  background-color: blueviolet;
+  border: 10px solid black;
+  border-radius: 20%;
+  margin: 20px;
+}
+h1 {
+  margin: 20px 30px;
+}
+h3 {
+  border: 3px solid black;
+  margin: 20px 20px;
+}
